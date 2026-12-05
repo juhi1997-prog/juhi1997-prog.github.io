@@ -13,7 +13,9 @@ project:
      - file: index.md
      - file: A graph from class.ipynb 
      - file: project 1/project_1.ipynb 
+     - file: project 2/project_2.ipynb
      - file: A fun project/funproject.ipynb
+     
     
 site:
   template: book-theme
